@@ -1,9 +1,13 @@
 <h1 align="center">Hi, I'm Hooman Vahdat 👋</h1>
 
 <p align="center">
-  <b>Data Analyst</b> · Toronto, Canada<br>
-  Specializing in <b>SQL, Python, Machine Learning & Interactive Dashboards</b>—turning raw data into actionable business insights.<br>
-  Currently pursuing an <b>M.Sc. in Data Science</b> at the University of Colorado Boulder.
+  <b>Software Developer / Data Analyst</b> · Toronto, Canada </p>
+  <br>
+  <p>
+  Full-Stack & Backend Engineering: Building scalable web applications, REST APIs, and interactive interfaces using Python, Java, C#, JavaScript/TypeScript, React, and Angular.</p>
+  <br>
+  <p>
+  Data Analytics & Machine Learning: Developing data pipelines, predictive models, and interactive dashboards using SQL, Python, and Streamlit, including SaaS churn, payment funnel, and healthcare   risk analysis.
 </p>
 
 <p align="center">
