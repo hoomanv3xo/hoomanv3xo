@@ -74,7 +74,7 @@ An interactive dashboard for exploring world population data by country and year
 
 | Period | Program | Institution |
 |---|---|---|
-| 2026 – Present | M.Sc. Data Science | University of Colorado Boulder |
+| 2026 – Present | B.Sc. Computing Science (BCS) Open Learning | Thompson Rivers University |
 | 2026 | CS50's Web Programming with Python and JavaScript | Harvard / edX |
 | 2026 | Big SQL Energy (Beginner & Intermediate) | [Big Data Energy](https://www.bigdataenergycourses.com/) |
 | 2013 – 2017 | University Certificate, Computer Programming Applications | Toronto Metropolitan University |
