@@ -47,16 +47,10 @@ This project involved setting up a local MySQL database, importing nine raw CSV 
 By evaluating payment status logs (payment_status_log) and customer subscription records, the analysis found that only 24.0% of subscriptions successfully convert to paid status, leaving $353,500 (77.3% of total pipeline revenue) uncollected.
 `SQL` · `Python`
 
-### [React Weather Dashboard](https://github.com/hoomanv3xo/Payment-Funnel-Analysis-SaaS-FinTech) 
+### [React Weather Dashboard](https://github.com/hoomanv3xo/React-Weather-Dashboard) 
 
 React and Vite dashboard using Open-Meteo data and Recharts, deployed on Vercel.
 `SQL` · `Python`
-
-
-
-
-
-
 
 
 ## 🛠️ Toolkit
