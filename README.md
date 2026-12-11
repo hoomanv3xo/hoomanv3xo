@@ -22,41 +22,39 @@
 
 ## Featured
 
-### [Payment Funnel Analysis SaaS FinTech](https://github.com/hoomanv3xo/Payment-Funnel-Analysis-SaaS-FinTech) 
+### [Ticket Tracker](https://github.com/hoomanv3xo/TicketTracker) 
 
-By evaluating payment status logs (payment_status_log) and customer subscription records, the analysis found that only 24.0% of subscriptions successfully convert to paid status, leaving $353,500 (77.3% of total pipeline revenue) uncollected.
+Support-ticket app in Blazor with EF Core and SQL Server: status workflow, filtering, comments, T-SQL stored procedures and a view, and xUnit tests.
+`ASP.NET` · `C#` . `T-SQL` · `xUnit`
 
-`SQL` · `Python`
+### [CSV Analytics Dashboard](https://github.com/hoomanv3xo/spring-data-dashboard) 
 
-### [SaaS Churn Prediction](https://github.com/hoomanv3xo/SaaS_Churn_Prediction)  
-A machine learning project that predicts which SaaS subscribers are likely to cancel, comparing three classification models and saving the best one for reuse.
+Spring Boot + MySQL. Upload a CSV and get descriptive statistics and charts back. Rows are saved with batched JDBC inserts (batch size 1,000, rewriteBatchedStatements=true), and a built-in timing panel shows where the time goes. A 50,000-row file uploads and charts in about 3.1 s (average of 3 runs).
+`Java21` · `Spring Boot` . `Maven` · `MySQL`
 
-'Python' . 'pandas' . 'NumPy' . 'scikit-learn' . 'XGBoost' . 'Matplotlib' . 'joblib'
+### [Dept Data Assistant](https://github.com/hoomanv3xo/spring-data-dashboard) 
 
-
-### [HealthCare Data Analysis](https://github.com/hoomanv3xo/HealthCare_Data_Analysis) 
-
-This project provides an end-to-end data pipeline and analytical suite for a synthetic healthcare dataset and it covers data cleaning, deduplication, schema standardization, and SQL/Python analytical queries targeting key stakeholder metrics.
-
-`SQL` · `Python` 
-
-### [Diabetes Prediction System](https://github.com/hoomanv3xo/diabetes-prediction-system) . [Live Demo](https://hooman-diabetes-prediction-system.streamlit.app/)
-
-A machine learning web app that estimates diabetes risk from patient health metrics. Built with **Streamlit** and a **Random Forest** pipeline trained on the Pima Indians Diabetes dataset (768 patients).
-
-`Python` · `Pandas` · `Numpy` · `Streamlit` · `Scikit-learn`
+A Flask app where an LLM agent answers natural-language questions by calling SQLite query tools. Passed a 15-question eval (15/15) at 3.5 s average response.
+`Python` · `FLASK` · `Cohere API`
 
 ### [Subscription-Data-Cleaning-Analysis-Project](https://github.com/hoomanv3xo/Subscription-Data-Cleaning-Analysis-Project) 
 
 This project involved setting up a local MySQL database, importing nine raw CSV datasets related to a subscription business (customers, products, subscriptions, payments, cancellations, and frontend events), cleaning and standardizing the data, and preparing it for relational analysis.
-
 `SQL` 
 
-### [World-Population-Dashboard](https://github.com/hoomanv3xo/World-Population-Dashboard) 
+### [Payment Funnel Analysis SaaS FinTech](https://github.com/hoomanv3xo/Payment-Funnel-Analysis-SaaS-FinTech) 
 
-An interactive dashboard for exploring world population data by country and year, built with Python, Plotly Dash, and pandas.
+By evaluating payment status logs (payment_status_log) and customer subscription records, the analysis found that only 24.0% of subscriptions successfully convert to paid status, leaving $353,500 (77.3% of total pipeline revenue) uncollected.
+`SQL` · `Python`
 
-`Python` · `Pandas` · `PLotly Dash` · `PLotly Express`
+### [React Weather Dashboard](https://github.com/hoomanv3xo/Payment-Funnel-Analysis-SaaS-FinTech) 
+
+React and Vite dashboard using Open-Meteo data and Recharts, deployed on Vercel.
+`SQL` · `Python`
+
+
+
+
 
 
 
