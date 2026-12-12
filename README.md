@@ -47,12 +47,12 @@ This project involved setting up a local MySQL database, importing nine raw CSV 
 By evaluating payment status logs (payment_status_log) and customer subscription records, the analysis found that only 24.0% of subscriptions successfully convert to paid status, leaving $353,500 (77.3% of total pipeline revenue) uncollected.
 `SQL` · `Python`
 
-### [React Weather Dashboard](https://github.com/hoomanv3xo/React-Weather-Dashboard) 
+### [React Weather Dashboard](https://github.com/hoomanv3xo/React-Weather-Dashboard) [Live Demo](https://hooman-weather.vercel.app/)
 
 React and Vite dashboard using Open-Meteo data and Recharts, deployed on Vercel.
 `SQL` · `Python`
 
-### [Subtract](https://github.com/hoomanv3xo/Subtract) [Live](https://hoomanxo.github.io/subtract/)
+### [Subtract](https://github.com/hoomanv3xo/Subtract) [Live Demo](https://hoomanxo.github.io/subtract/)
 
 Subtract shows every subscription you pay for, what it costs per year, and what renews next. No account to make, nothing to link, and your data never leaves your device.
 `HTML` · `CSS`
