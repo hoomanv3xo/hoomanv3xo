@@ -22,10 +22,10 @@
 
 ## Featured
 
-### [Ticket Tracker](https://github.com/hoomanv3xo/TicketTracker) 
+### [Dataset Explorer: SQL joins, charts and ML in the browser](https://github.com/hoomanv3xo/dataset-explorer) 
 
-Support-ticket app in Blazor with EF Core and SQL Server: status workflow, filtering, comments, T-SQL stored procedures and a view, and xUnit tests.
-`ASP.NET` · `C#` . `T-SQL` · `xUnit`
+Full-stack data analysis app I built with Vue 3, Flask and pandas. Upload CSVs, join them with SQL, explore columns, scatter plots and correlations, then train a random forest on any column and see how well it predicts rows it hasn't seen. Open source on GitHub.
+`Vue 3` · `Vite` . `JavaScript` · `Flask` · `Python` . ` pandas` · `scikit-learn`  . `SQLite` · `REST API` · `Git`
 
 ### [CSV Analytics Dashboard](https://github.com/hoomanv3xo/spring-data-dashboard) 
 
